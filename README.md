@@ -1,0 +1,1 @@
+# STATIC-KING-SHOP
